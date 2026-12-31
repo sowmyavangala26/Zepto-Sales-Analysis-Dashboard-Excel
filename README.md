@@ -14,11 +14,6 @@
 - Support business decision-making through data visualization.
 
 ---
-
-## Dataset Used
-
-<a href ="https://github.com/Sowmya782/ZEPTO-SALES-DASHBOARD/blob/main/ZEPTO_SALES%20DASHBOARD.xlsx">Dataset</a>
-
 ---
 
 ## Questions (KPIs)
@@ -41,7 +36,7 @@
 
 ## Dashboard
 
-<a href ="https://github.com/Sowmya782/ZEPTO-SALES-DASHBOARD/blob/main/ZEPTO%20SALES%20DASHBOARD.png">DASHBOARD</a>
+<a href ="https://github.com/sowmyavangala26/Zepto-Sales-Analysis-Dashboard-Excel/blob/main/ZEPTO_SALES%20DASHBOARD.xlsx">DASHBOARD</a>
 
 ---
 
